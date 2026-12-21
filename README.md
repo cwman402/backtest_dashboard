@@ -183,3 +183,5 @@ drawdown, Sharpe and Calmar) are included in the exported metrics JSON.
   (they assume a 100-unit starting notional) but win rate, profit factor,
   expectancy and other trade statistics are computed directly from the P&L.
 - Everything runs locally; there is no network access.
+
+![Backtest Dashboard](backtest_db.jpg)
