@@ -28,6 +28,12 @@ Multiple files can be loaded at once; each becomes a dataset you can compare.
 `bt.py` is the same analysis without a browser: it loads one or more CSVs,
 blends them into one portfolio and prints stats plus a chart.
 
+Requires Python 3.10+ and three packages:
+
+```bash
+pip install -r requirements.txt     # numpy, pandas, matplotlib
+```
+
 ```bash
 ./bt.py a.csv b.csv -w 60,40                 # 60/40 split of every period's returns
 ./bt.py a.csv b.csv -w a=70,b=30 --rf 2      # weights by name, 2% risk-free
