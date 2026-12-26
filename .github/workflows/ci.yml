@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cli-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas matplotlib
+
+      - name: Syntax check
+        run: python -m py_compile bt.py
+
+      - name: CLI help
+        run: python bt.py --help
+
+      - name: Smoke test on sample.csv
+        run: python bt.py sample.csv -f png -o /tmp/report.png --json /tmp/metrics.json
+
+      - name: Check metrics output
+        run: python -c "import json; d = json.load(open('/tmp/metrics.json')); assert d; print(list(d)[:5])"

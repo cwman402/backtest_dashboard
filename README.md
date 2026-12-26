@@ -1,10 +1,15 @@
 # Backtest Dashboard
 
+[![CI](https://github.com/cwman402/backtest_dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/cwman402/backtest_dashboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A single-file, fully client-side backtest reviewer. Drop one or more CSV
 exports from your backtests into `index.html` and immediately get an equity
 curve, drawdown, risk metrics, monthly heatmap and trade statistics — all
 computed in the browser. **No install, no server, no dependencies; nothing is
 uploaded or stored.**
+
+![Backtest Dashboard](backtest_db.jpg)
 
 ## Usage
 
@@ -183,5 +188,3 @@ drawdown, Sharpe and Calmar) are included in the exported metrics JSON.
   (they assume a 100-unit starting notional) but win rate, profit factor,
   expectancy and other trade statistics are computed directly from the P&L.
 - Everything runs locally; there is no network access.
-
-![Backtest Dashboard](backtest_db.jpg)
