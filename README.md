@@ -11,6 +11,28 @@ uploaded or stored.**
 
 ![Backtest Dashboard](backtest_db.jpg)
 
+## Screenshots
+
+The dashboard with demo data loaded, captured with Playwright.
+
+**Overview** — dataset controls, auto-detected column mapping, risk metrics and the equity curve.
+
+![Dashboard overview](screenshots/02-dashboard-overview.png)
+
+**Analysis panels** — drawdown, monthly returns heatmap, return distribution and rolling Sharpe.
+
+![Analysis panels](screenshots/03-analysis-panels.png)
+
+**Blend and weighting** — a risk-parity weighted blended portfolio driving the metrics.
+
+![Blend and weighting](screenshots/04-blend-weighting.png)
+
+**Empty state** — drop a CSV or load the built-in demo.
+
+![Empty state](screenshots/01-empty-state.png)
+
+Regenerate the screenshots with `python scripts/capture_screenshots.py` (requires Playwright).
+
 ## Usage
 
 Open `index.html` directly in any modern browser (double-click, or
